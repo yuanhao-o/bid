@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30 16:05",
- "since": "2026-11-28",
+ "generatedAt": "2026-12-01 05:21",
+ "since": "2026-11-29",
  "keywords": [
   "装饰",
   "装修",
@@ -11,6 +11,35 @@
   "EPC",
   "总承包"
  ],
- "count": 0,
- "items": []
+ "count": 2,
+ "items": [
+  {
+   "id": "b6495adc15d684ab",
+   "title": "湖北农资控股集团宜昌农资储备库建设项目工程总承包（EPC）(HBSJ-202611FJ-235001001)招标公告",
+   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261130/2030399e-d135-4faa-b2ab-c3c86598b085.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261130/2030399e-d135-4faa-b2ab-c3c86598b085.html",
+   "source": "hbbidcloud",
+   "region": "湖北",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "EPC/总承包",
+   "tenderer": "湖北省农业生产资料控股集团有限公司",
+   "publishTime": "2026-11-30",
+   "summary": "招标单位：湖北省农业生产资料控股集团有限公司；招标范围：施工图设计、专项设计、深化设计等；建设规模：新征农资储备库建设用地45.62亩；投标截止：2026年12月21日 09时30分；预算投资：3500万元；标段：1个标段 计划工期：210日历天，计划开工日期2026-12-30"
+  },
+  {
+   "id": "c09b05077d3b946a",
+   "title": "维修工程2026-2027年度造价咨询服务单位遴选项目第二次分散采购公告",
+   "url": "http://cgyztb.whut.edu.cn/cgfscg/5461.chtml",
+   "normalizedUrl": "http://cgyztb.whut.edu.cn/cgfscg/5461.chtml",
+   "source": "whut-cgyztb",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "遴选公告",
+   "workType": "咨询/造价",
+   "tenderer": "武汉理工大学",
+   "publishTime": "2026-11-30",
+   "summary": "【遴选公告】维修工程2026-2027年度造价咨询服务单位遴选项目第二次分散采购公告 · 地区：湖北武汉 · 来源：whut-cgyztb · 正文要点待补，以原文为准"
+  }
+ ]
 }
