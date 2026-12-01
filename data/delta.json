@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01 05:21",
+ "generatedAt": "2026-12-01 23:58",
  "since": "2026-11-29",
  "keywords": [
   "装饰",
@@ -11,10 +11,80 @@
   "EPC",
   "总承包"
  ],
- "count": 2,
+ "count": 7,
  "items": [
   {
-   "id": "b6495adc15d684ab",
+   "id": "cb7144324aa3d0b9",
+   "title": "湖北省人民医院主院区5号楼改扩建项目项目报建公告(项目编号HBSJ-202612FJ-245)",
+   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261201/0d76183f-e217-49c2-b3da-bfe6fdb80328.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261201/0d76183f-e217-49c2-b3da-bfe6fdb80328.html",
+   "source": "hbbidcloud",
+   "region": "湖北",
+   "industry": "房建",
+   "noticeType": "项目报建公告",
+   "workType": "施工",
+   "tenderer": "—",
+   "publishTime": "2026-12-01",
+   "summary": "【项目报建公告】湖北省人民医院主院区5号楼改扩建项目项目报建公告(项目编号HBSJ-202612FJ-245) · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "be24fff712d9c7b9",
+   "title": "行政生活区安全隐患及环境整治改造项目项目报建公告(项目编号HBSJ-202612FJ-244)",
+   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261201/5533ad30-764f-4f18-8f22-a6ffcaf83fba.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261201/5533ad30-764f-4f18-8f22-a6ffcaf83fba.html",
+   "source": "hbbidcloud",
+   "region": "湖北",
+   "industry": "房建",
+   "noticeType": "项目报建公告",
+   "workType": "施工",
+   "tenderer": "—",
+   "publishTime": "2026-12-01",
+   "summary": "【项目报建公告】行政生活区安全隐患及环境整治改造项目项目报建公告(项目编号HBSJ-202612FJ-244) · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "8558950fe95d1285",
+   "title": "湖北体育职业学院教学生活用房及配套设施项目工程总承包（EPC）(HBSJ-202601FJ-006002001)资审文件公告",
+   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261201/9a982c7f-f910-43a4-8bd4-392ccb8f6985.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261201/9a982c7f-f910-43a4-8bd4-392ccb8f6985.html",
+   "source": "hbbidcloud",
+   "region": "湖北",
+   "industry": "房建",
+   "noticeType": "资格预审公告",
+   "workType": "EPC/总承包",
+   "tenderer": "—",
+   "publishTime": "2026-12-01",
+   "summary": "【资格预审公告】湖北体育职业学院教学生活用房及配套设施项目工程总承包（EPC）(HBSJ-202601FJ-006002001)资审文件公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "83581540356118dd",
+   "title": "武汉理工大学余家头学生宿舍改扩建二期家具公开招标公告",
+   "url": "http://cgyztb.whut.edu.cn/cgjzcg/5469.chtml",
+   "normalizedUrl": "http://cgyztb.whut.edu.cn/cgjzcg/5469.chtml",
+   "source": "whut-cgyztb",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "施工",
+   "tenderer": "武汉理工大学",
+   "publishTime": "2026-12-01",
+   "summary": "【招标公告】武汉理工大学余家头学生宿舍改扩建二期家具公开招标公告 · 地区：湖北武汉 · 来源：whut-cgyztb · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "92d1a2205d483768",
+   "title": "档案馆机房改造项目分散采购公告",
+   "url": "http://cgyztb.whut.edu.cn/cgfscg/5465.chtml",
+   "normalizedUrl": "http://cgyztb.whut.edu.cn/cgfscg/5465.chtml",
+   "source": "whut-cgyztb",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "施工",
+   "tenderer": "武汉理工大学",
+   "publishTime": "2026-12-01",
+   "summary": "【招标公告】档案馆机房改造项目分散采购公告 · 地区：湖北武汉 · 来源：whut-cgyztb · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "62cb2c9759f37602",
    "title": "湖北农资控股集团宜昌农资储备库建设项目工程总承包（EPC）(HBSJ-202611FJ-235001001)招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261130/2030399e-d135-4faa-b2ab-c3c86598b085.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261130/2030399e-d135-4faa-b2ab-c3c86598b085.html",
@@ -23,12 +93,12 @@
    "industry": "房建",
    "noticeType": "招标公告",
    "workType": "EPC/总承包",
-   "tenderer": "湖北省农业生产资料控股集团有限公司",
+   "tenderer": "—",
    "publishTime": "2026-11-30",
-   "summary": "招标单位：湖北省农业生产资料控股集团有限公司；招标范围：施工图设计、专项设计、深化设计等；建设规模：新征农资储备库建设用地45.62亩；投标截止：2026年12月21日 09时30分；预算投资：3500万元；标段：1个标段 计划工期：210日历天，计划开工日期2026-12-30"
+   "summary": "【招标公告】湖北农资控股集团宜昌农资储备库建设项目工程总承包（EPC）(HBSJ-202611FJ-235001001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "c09b05077d3b946a",
+   "id": "7ec1b5007309991a",
    "title": "维修工程2026-2027年度造价咨询服务单位遴选项目第二次分散采购公告",
    "url": "http://cgyztb.whut.edu.cn/cgfscg/5461.chtml",
    "normalizedUrl": "http://cgyztb.whut.edu.cn/cgfscg/5461.chtml",
