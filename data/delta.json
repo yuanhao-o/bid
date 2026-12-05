@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05 15:38",
- "since": "2026-12-03",
+ "generatedAt": "2026-12-06 01:10",
+ "since": "2026-12-04",
  "keywords": [
   "装饰",
   "装修",
@@ -11,10 +11,38 @@
   "EPC",
   "总承包"
  ],
- "count": 12,
+ "count": 7,
  "items": [
   {
-   "id": "f904cbaee9df56dd",
+   "id": "13a38cd31b619956",
+   "title": "【黄冈市中心】黄冈师范学院东校区学生宿舍A、B栋项目监理服务项目(HBHG-202611FJ-014002001)招标公告",
+   "url": "https://www.hbbidcloud.cn/huanggang/jyxx/004002/004002001/20261205/69beb63f-9bd2-4a0c-9c21-49df6d062dc2.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/huanggang/jyxx/004002/004002001/20261205/69beb63f-9bd2-4a0c-9c21-49df6d062dc2.html",
+   "source": "huanggang-ggzy",
+   "region": "湖北黄冈",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "监理",
+   "tenderer": "黄冈师范学院",
+   "publishTime": "2026-12-05",
+   "summary": "招标单位：黄冈师范学院；招标范围：本项目为黄冈师范学院东校区学生宿舍A、B栋项目工程总承包（EPC）全过程监理，服务范围包含本项目设计、采购、施工、竣工验收及缺陷责任期监理服务，对EPC总承包单位的质量、进度、安全…；建设规模：新建地上十二层（另须设屋面楼梯间及设备机房层）学生宿"
+  },
+  {
+   "id": "1ae31aac25eed9bf",
+   "title": "【仙桃市中心】湖北省仙桃市国家水产种质资源黄鳝活体保种场建设项目(HBXT-202611FJ-032001001)招标公告",
+   "url": "https://www.hbbidcloud.cn/xiantao/jyxx/004002/004002001/20261205/cdb6ce94-316b-4130-bbfd-c0e3aeaa6038.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/xiantao/jyxx/004002/004002001/20261205/cdb6ce94-316b-4130-bbfd-c0e3aeaa6038.html",
+   "source": "xiantao-ggzy",
+   "region": "湖北仙桃",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "施工",
+   "tenderer": "—",
+   "publishTime": "2026-12-05",
+   "summary": "招标范围：工程量清单所示全部内容；建设规模：总投资额：1054.463031万元，车间改造、联动大棚、池塘清淤及养殖系统工程等；投标截止：2026年12月28日 10时00分；预算投资：1054.463031万元；标段：1个标段 计划工期：365日历天，计划开工日期2027-01"
+  },
+  {
+   "id": "6e119990421eee36",
    "title": "湖北省人民医院老旧病区适应性改造项目工程总承包（2）项目医用气体暂估价项目(第二次)(HBSJ-202410FJ-226005002)招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261204/b7244ee1-2675-4736-83ae-f1001f3a5726.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261204/b7244ee1-2675-4736-83ae-f1001f3a5726.html",
@@ -28,7 +56,7 @@
    "summary": "【招标公告】湖北省人民医院老旧病区适应性改造项目工程总承包（2）项目医用气体暂估价项目(第二次)(HBSJ-202410FJ-226005002)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "871d389e689e085d",
+   "id": "52c885f1b51e8b6e",
    "title": "环湖12、13、19三栋学生公寓整体修缮项目工程总承包项目报建公告(项目编号HBSJ-202612FJ-250)",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261204/d545fa46-a310-46c2-a0fc-86c1b6dad02c.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261204/d545fa46-a310-46c2-a0fc-86c1b6dad02c.html",
@@ -42,7 +70,7 @@
    "summary": "【项目报建公告】环湖12、13、19三栋学生公寓整体修缮项目工程总承包项目报建公告(项目编号HBSJ-202612FJ-250) · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "1ee429dd814307e6",
+   "id": "e6eec7b2f734df63",
    "title": "【十堰市中心】十堰市物流枢纽集疏运基地项目A1、A2冷库设备采购与安装项目(第二次)(HBSY-202504FJ-007005002)招标公告",
    "url": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261204/d52729b5-9fbc-4935-afd2-f3d3f7275e9a.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261204/d52729b5-9fbc-4935-afd2-f3d3f7275e9a.html",
@@ -56,7 +84,7 @@
    "summary": "招标单位：十堰市建投工程有限公司；招标范围：本次招标包括冷库设备的制造、采购、包装、运输、安装、调试、人员培训、试运行、报检、验收，直至交钥匙及质保期内维修、保养，售后服务以及压力容器及压力管道报验等，其他技术要求详见招标文…；建设规模：十堰市物流枢纽集疏运基地项目涉及10栋单体"
   },
   {
-   "id": "1bfc95eee5339679",
+   "id": "0e022fecc7c0f5f2",
    "title": "【孝感市本级中心】高新区直属大会幸福里幼儿园装修改造项目（EPC）(HBXG-202611FJ-030001001)资审文件公告",
    "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004002/004002001/20261204/b2babc32-5c94-427c-b76b-e73245d18958.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004002/004002001/20261204/b2babc32-5c94-427c-b76b-e73245d18958.html",
@@ -70,7 +98,7 @@
    "summary": "招标单位：孝感高新技术产业开发区教育服务中心；招标范围：本项目采用EPC模式，招标范围包括：本项目的施工图设计、施工、材料设备采购及安装、工程竣工验收、缺陷责任期保修及相关后续服务等工作，并对工程的质量、安全、进度等全面负责。资格预审申请文件的递交 6.1 资格预审申请文件递交截"
   },
   {
-   "id": "86e7e385295106dd",
+   "id": "84142f9df0118abd",
    "title": "汽车工程学院展厅改造分散采购公告",
    "url": "http://cgyztb.whut.edu.cn/cgfscg/5480.chtml",
    "normalizedUrl": "http://cgyztb.whut.edu.cn/cgfscg/5480.chtml",
@@ -82,104 +110,6 @@
    "tenderer": "武汉理工大学",
    "publishTime": "2026-12-04",
    "summary": "【招标公告】汽车工程学院展厅改造分散采购公告 · 地区：湖北武汉 · 来源：whut-cgyztb · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "36c87a1741c6c9a0",
-   "title": "行政生活区安全隐患及环境整治改造项目施工(HBSJ-202612FJ-244001001)招标公告",
-   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261203/32a03bb5-10d4-4a07-8a9f-11492538bffe.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261203/32a03bb5-10d4-4a07-8a9f-11492538bffe.html",
-   "source": "hbbidcloud",
-   "region": "湖北",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "施工",
-   "tenderer": "—",
-   "publishTime": "2026-12-03",
-   "summary": "【招标公告】行政生活区安全隐患及环境整治改造项目施工(HBSJ-202612FJ-244001001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "2dfbd0f68b24bc60",
-   "title": "国家税务总局蕲春县税务局漕河税务分局综合业务办公用房维修改造项目项目报建公告(项目编号HBSJ-202612FJ-248)",
-   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261203/b6d308ac-fe3a-47a2-a83e-96f55346b85f.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261203/b6d308ac-fe3a-47a2-a83e-96f55346b85f.html",
-   "source": "hbbidcloud",
-   "region": "湖北",
-   "industry": "房建",
-   "noticeType": "项目报建公告",
-   "workType": "施工",
-   "tenderer": "—",
-   "publishTime": "2026-12-03",
-   "summary": "【项目报建公告】国家税务总局蕲春县税务局漕河税务分局综合业务办公用房维修改造项目项目报建公告(项目编号HBSJ-202612FJ-248) · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "dfc42be874771beb",
-   "title": "武汉理工大学余家头学生宿舍改扩建（二期）及南湖工科综合实训中心（二期）规划条件核实测量分散采购公告",
-   "url": "http://cgyztb.whut.edu.cn/cgfscg/5476.chtml",
-   "normalizedUrl": "http://cgyztb.whut.edu.cn/cgfscg/5476.chtml",
-   "source": "whut-cgyztb",
-   "region": "湖北武汉",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "施工",
-   "tenderer": "武汉理工大学",
-   "publishTime": "2026-12-03",
-   "summary": "【招标公告】武汉理工大学余家头学生宿舍改扩建（二期）及南湖工科综合实训中心（二期）规划条件核实测量分散采购公告 · 地区：湖北武汉 · 来源：whut-cgyztb · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "651d0f91ef7c6daf",
-   "title": "武汉市水务集团有限公司琴断口水厂2.36MWp 分布式光伏项目设计施工总承包（EPC）",
-   "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612031306534713&registrationId=202611090908111134&type=details",
-   "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612031306534713&registrationId=202611090908111134&type=details",
-   "source": "whzbtb",
-   "region": "湖北武汉",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "EPC/总承包",
-   "tenderer": "武汉市流域治理水环境有限公司",
-   "publishTime": "2026-12-03",
-   "summary": "招标单位：武汉市流域治理水环境有限公司；投标截止：2026-12-25 09:59 | 评标办法：（适用于评定；评标办法：（适用于评定分离）武汉市建设工程工程总承包招标文件示范文本（综合评估法）"
-  },
-  {
-   "id": "e49a4c263ab96dc7",
-   "title": "溪谷儿童友好型公共空间工程总承包（EPC）",
-   "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612021612544854&registrationId=202612021144031809&type=details",
-   "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612021612544854&registrationId=202612021144031809&type=details",
-   "source": "whzbtb",
-   "region": "湖北武汉",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "EPC/总承包",
-   "tenderer": "武汉葛化建设投资发展有限公司",
-   "publishTime": "2026-12-03",
-   "summary": "招标单位：武汉葛化建设投资发展有限公司；投标截止：2026-12-25 09:59 | 评标办法：（适用于评定；评标办法：（适用于评定分离）武汉市建设工程工程总承包招标文件示范文本（综合评估法）"
-  },
-  {
-   "id": "580fdc4674f753f1",
-   "title": "武汉市江岸区城市更新黑泥湖村城中村基础设施改造提升项目监理（评定分离）",
-   "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612031154033548&registrationId=202611301542350111&type=details",
-   "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612031154033548&registrationId=202611301542350111&type=details",
-   "source": "whzbtb",
-   "region": "湖北武汉",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "监理",
-   "tenderer": "武汉市江岸区建设项目管理中心",
-   "publishTime": "2026-12-03",
-   "summary": "招标单位：武汉市江岸区建设项目管理中心；投标截止：2026-12-08 17:00"
-  },
-  {
-   "id": "63fc76b7f88a800d",
-   "title": "武汉科技大学教十三楼学院实验室弱电改造项目（二次）竞争性谈判公告",
-   "url": "https://cgpt.wust.edu.cn/cggghwl/6783.chtml",
-   "normalizedUrl": "https://cgpt.wust.edu.cn/cggghwl/6783.chtml",
-   "source": "wust-cgpt",
-   "region": "湖北武汉",
-   "industry": "房建",
-   "noticeType": "谈判公告",
-   "workType": "施工",
-   "tenderer": "武汉科技大学",
-   "publishTime": "2026-12-03",
-   "summary": "【谈判公告】武汉科技大学教十三楼学院实验室弱电改造项目（二次）竞争性谈判公告 · 地区：湖北武汉 · 来源：wust-cgpt · 正文要点待补，以原文为准"
   }
  ]
 }
