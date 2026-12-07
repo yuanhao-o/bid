@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07 01:04",
+ "generatedAt": "2026-12-07 15:59",
  "since": "2026-12-05",
  "keywords": [
   "装饰",
@@ -11,10 +11,24 @@
   "EPC",
   "总承包"
  ],
- "count": 2,
+ "count": 3,
  "items": [
   {
-   "id": "22ae4df9e9ea557f",
+   "id": "1839aa71c0ee623a",
+   "title": "【仙桃市中心】仙桃市杨岗二期农民安置小区建设项目EPC项目报建公告(项目编号HBXT-202612FJ-033)",
+   "url": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261207/eab1bd17-c5a9-46d6-9c20-91536a01acd1.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261207/eab1bd17-c5a9-46d6-9c20-91536a01acd1.html",
+   "source": "xiantao-ggzy",
+   "region": "湖北仙桃",
+   "industry": "房建",
+   "noticeType": "项目报建公告",
+   "workType": "EPC/总承包",
+   "tenderer": "—",
+   "publishTime": "2026-12-07",
+   "summary": "总投资额（万元） 18144.34 仙发改审批[2026]135号 2026/12/07 2026/12/18"
+  },
+  {
+   "id": "ca57f84291684447",
    "title": "【黄冈市中心】黄冈师范学院东校区学生宿舍A、B栋项目监理服务项目(HBHG-202611FJ-014002001)招标公告",
    "url": "https://www.hbbidcloud.cn/huanggang/jyxx/004002/004002001/20261205/69beb63f-9bd2-4a0c-9c21-49df6d062dc2.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/huanggang/jyxx/004002/004002001/20261205/69beb63f-9bd2-4a0c-9c21-49df6d062dc2.html",
@@ -28,7 +42,7 @@
    "summary": "招标单位：黄冈师范学院；招标范围：本项目为黄冈师范学院东校区学生宿舍A、B栋项目工程总承包（EPC）全过程监理，服务范围包含本项目设计、采购、施工、竣工验收及缺陷责任期监理服务，对EPC总承包单位的质量、进度、安全…；建设规模：新建地上十二层（另须设屋面楼梯间及设备机房层）学生宿"
   },
   {
-   "id": "0f44f04c54d6237d",
+   "id": "7bbef61b12e648aa",
    "title": "【仙桃市中心】湖北省仙桃市国家水产种质资源黄鳝活体保种场建设项目(HBXT-202611FJ-032001001)招标公告",
    "url": "https://www.hbbidcloud.cn/xiantao/jyxx/004002/004002001/20261205/cdb6ce94-316b-4130-bbfd-c0e3aeaa6038.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/xiantao/jyxx/004002/004002001/20261205/cdb6ce94-316b-4130-bbfd-c0e3aeaa6038.html",
