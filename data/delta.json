@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08 05:51",
+ "generatedAt": "2026-12-08 18:53",
  "since": "2026-12-06",
  "keywords": [
   "装饰",
@@ -11,10 +11,38 @@
   "EPC",
   "总承包"
  ],
- "count": 3,
+ "count": 5,
  "items": [
   {
-   "id": "621d5f2412a26d4a",
+   "id": "d14df543d3d13cdf",
+   "title": "【孝感市本级中心】控制设备能力提升建设项目（EPC）(HBXG-202611FJ-031001001)招标公告",
+   "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004002/004002001/20261208/351015dc-c19f-4deb-9f7e-538be735412b.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004002/004002001/20261208/351015dc-c19f-4deb-9f7e-538be735412b.html",
+   "source": "xiaogan-ggzy",
+   "region": "湖北孝感",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "EPC/总承包",
+   "tenderer": "湖北三江航天红峰控制有限公司",
+   "publishTime": "2026-12-08",
+   "summary": "招标单位：湖北三江航天红峰控制有限公司；招标范围：本项目采用EPC总承包方式，包括本项目的设计、施工直至整体项目验收完成等工作，并对承包工程的质量、安全、进度等全面负责；建设规模：扩建 403 厂房（中区），新增建筑面积；投标截止：2026年12月29日 09时00分；标段：1 "
+  },
+  {
+   "id": "8062772f39e6332d",
+   "title": "【黄冈市中心】黄冈滨湖农苑二期项目写字楼装饰装修工程总承包（EPC）(HBHG-202309FJ-011002001)资审文件公告",
+   "url": "https://www.hbbidcloud.cn/huanggang/jyxx/004002/004002001/20261208/84046808-6ce1-4888-8a3d-d23c9fe78486.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/huanggang/jyxx/004002/004002001/20261208/84046808-6ce1-4888-8a3d-d23c9fe78486.html",
+   "source": "huanggang-ggzy",
+   "region": "湖北黄冈",
+   "industry": "房建",
+   "noticeType": "资格预审公告",
+   "workType": "EPC/总承包",
+   "tenderer": "湖北邦朗置业有限公司",
+   "publishTime": "2026-12-08",
+   "summary": "招标单位：湖北邦朗置业有限公司；招标范围：包括工程项目的设计、采购、施工直至所有承担范围内工作内容竣工验收合格、取得项目竣工验收备案证及整体移交，以及招标人要求的其它工作等所有内容，并对承包项目的质量、安全、工期、造价等全…。②施工资质：同时具备建设行政主管部门颁发的建筑装修装饰"
+  },
+  {
+   "id": "d1338093e97874aa",
    "title": "【十堰市中心】汽车文化创意中心项目汽车文化创意中心项目（一期）金属屋面施工专业承包工程(HBSY-202606FJ-017003001)招标公告",
    "url": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261207/1d4ccd17-3d8e-4d1c-b545-88c64f28a27d.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261207/1d4ccd17-3d8e-4d1c-b545-88c64f28a27d.html",
@@ -28,7 +56,7 @@
    "summary": "招标单位：十堰市善城投资建设有限公司；招标范围：本项目施工图纸及工程量清单范围内的所有内容 标段划分：1个标段 计划工期：50日历天，计划开工日期2027-01-08 合同估算价：1273.00万元 2.3其他：/ 3.投标人资…；建设规模：本项目总建筑面积29969.92平方米"
   },
   {
-   "id": "99e2ca9137d26d8f",
+   "id": "fe4332ab5f24ffa7",
    "title": "【仙桃市中心】仙桃市昌丁陈农民安置小区建设项目EPC项目报建公告(项目编号HBXT-202612FJ-034)",
    "url": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261207/0cc5c155-2a02-4751-be50-65d2b0e663db.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261207/0cc5c155-2a02-4751-be50-65d2b0e663db.html",
@@ -42,7 +70,7 @@
    "summary": "总投资额（万元） 32387.34 仙发改审批[2026]136号 2026/12/07 2026/12/18"
   },
   {
-   "id": "ade0b703e7bed22c",
+   "id": "ba6233c7aa4a45a7",
    "title": "【仙桃市中心】仙桃市杨岗二期农民安置小区建设项目EPC项目报建公告(项目编号HBXT-202612FJ-033)",
    "url": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261207/eab1bd17-c5a9-46d6-9c20-91536a01acd1.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261207/eab1bd17-c5a9-46d6-9c20-91536a01acd1.html",
