@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15 11:23",
- "since": "2026-12-13",
+ "generatedAt": "2026-12-16 03:30",
+ "since": "2026-12-14",
  "keywords": [
   "装饰",
   "装修",
@@ -14,6 +14,20 @@
  "count": 2,
  "items": [
   {
+   "id": "89600dc12c869546",
+   "title": "【HSBFC14-20261001】国家文化产业研究中心文化数字化实验室改造项目采购公告",
+   "url": "https://zb.ccnu.edu.cn/viewer.do?id=4074846&ver=2",
+   "normalizedUrl": "https://zb.ccnu.edu.cn/viewer.do?id=4074846&ver=2",
+   "source": "ccnu-zb",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "施工",
+   "tenderer": "华中师范大学",
+   "publishTime": "2026-12-15",
+   "summary": "【招标公告】（新）【快速采购】【HSBFC14-20261001】国家文化产业研究中心文化数字化实验室改造项目采购公告 · 地区：湖北武汉 · 来源：ccnu-zb · 正文要点待补，以原文为准"
+  },
+  {
    "id": "e047c6ae5ec0acf4",
    "title": "2026年武汉市武昌区住宅老旧电梯更新项目(正式批） 工程总承包epc （评定分离）",
    "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612141510117497&registrationId=202612141040476154&type=details",
@@ -26,20 +40,6 @@
    "tenderer": "武汉弘德工程项目管理有限公司",
    "publishTime": "2026-12-14",
    "summary": "招标单位：武汉弘德工程项目管理有限公司；投标截止：2026-12-19 19:00"
-  },
-  {
-   "id": "d6c8dfe9d51391ae",
-   "title": "湖北省人民医院主院区5号楼改扩建项目工程总承包(HBSJ-202612FJ-245001001)招标公告",
-   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261213/b5420653-eca3-43b9-8ba4-636ac356e6bd.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261213/b5420653-eca3-43b9-8ba4-636ac356e6bd.html",
-   "source": "hbbidcloud",
-   "region": "湖北",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "EPC/总承包",
-   "tenderer": "—",
-   "publishTime": "2026-12-13",
-   "summary": "【招标公告】湖北省人民医院主院区5号楼改扩建项目工程总承包(HBSJ-202612FJ-245001001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   }
  ]
 }
