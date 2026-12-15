@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14 21:57",
- "since": "2026-12-12",
+ "generatedAt": "2026-12-15 11:12",
+ "since": "2026-12-13",
  "keywords": [
   "装饰",
   "装修",
@@ -11,10 +11,24 @@
   "EPC",
   "总承包"
  ],
- "count": 1,
+ "count": 2,
  "items": [
   {
-   "id": "378bc9257c7cd84d",
+   "id": "90d45a754d0b921d",
+   "title": "2026年武汉市武昌区住宅老旧电梯更新项目(正式批） 工程总承包epc （评定分离）",
+   "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612141510117497&registrationId=202612141040476154&type=details",
+   "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612141510117497&registrationId=202612141040476154&type=details",
+   "source": "whzbtb",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "EPC/总承包",
+   "tenderer": "武汉弘德工程项目管理有限公司",
+   "publishTime": "2026-12-14",
+   "summary": "招标单位：武汉弘德工程项目管理有限公司；投标截止：2026-12-19 19:00"
+  },
+  {
+   "id": "2278fd04c53c187c",
    "title": "湖北省人民医院主院区5号楼改扩建项目工程总承包(HBSJ-202612FJ-245001001)招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261213/b5420653-eca3-43b9-8ba4-636ac356e6bd.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261213/b5420653-eca3-43b9-8ba4-636ac356e6bd.html",
