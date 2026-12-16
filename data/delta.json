@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16 03:30",
+ "generatedAt": "2026-12-16 19:44",
  "since": "2026-12-14",
  "keywords": [
   "装饰",
@@ -11,10 +11,38 @@
   "EPC",
   "总承包"
  ],
- "count": 2,
+ "count": 4,
  "items": [
   {
-   "id": "89600dc12c869546",
+   "id": "d12035941c28016c",
+   "title": "湖北农发恒泰农业有限公司“江汉大米”5G智能工厂联农带农建设项目EPC工程总承包(HBSJ-202612FJ-252001001)招标公告",
+   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261216/646ffb95-a2b6-4693-9671-89a42f2158c2.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261216/646ffb95-a2b6-4693-9671-89a42f2158c2.html",
+   "source": "hbbidcloud",
+   "region": "湖北",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "EPC/总承包",
+   "tenderer": "湖北农发恒泰农业有限公司",
+   "publishTime": "2026-12-16",
+   "summary": "招标单位：湖北农发恒泰农业有限公司；招标范围：本项目为设计、采购、施工工程总承包EPC模式，包括本项目的设计、采购、施工、竣工验收、备案、移交、配合完成结（决）算、工程保修等阶段全过程实施和管理，并对工程的质量、安全、工期和造…；建设规模：智能烘干中心1栋（(600吨/批烘干设施"
+  },
+  {
+   "id": "0444c175d41aeaf2",
+   "title": "华中科技大学同济医学院附属协和医院车谷院区门诊楼改造项目项目报建公告(项目编号HBSJ-202612FJ-255)",
+   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261216/913ffeaa-1f61-4236-a09a-f8a8f87a2346.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261216/913ffeaa-1f61-4236-a09a-f8a8f87a2346.html",
+   "source": "hbbidcloud",
+   "region": "湖北",
+   "industry": "房建",
+   "noticeType": "项目报建公告",
+   "workType": "施工",
+   "tenderer": "—",
+   "publishTime": "2026-12-16",
+   "summary": "【项目报建公告】华中科技大学同济医学院附属协和医院车谷院区门诊楼改造项目项目报建公告(项目编号HBSJ-202612FJ-255) · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "9e06fb5d03e8886d",
    "title": "【HSBFC14-20261001】国家文化产业研究中心文化数字化实验室改造项目采购公告",
    "url": "https://zb.ccnu.edu.cn/viewer.do?id=4074846&ver=2",
    "normalizedUrl": "https://zb.ccnu.edu.cn/viewer.do?id=4074846&ver=2",
