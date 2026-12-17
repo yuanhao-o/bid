@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16 19:44",
- "since": "2026-12-14",
+ "generatedAt": "2026-12-17 13:44",
+ "since": "2026-12-15",
  "keywords": [
   "装饰",
   "装修",
@@ -14,7 +14,21 @@
  "count": 4,
  "items": [
   {
-   "id": "d12035941c28016c",
+   "id": "ce38ce7a426a57b3",
+   "title": "国家税务总局蕲春县税务局漕河税务分局综合业务办公用房维修改造项目(HBSJ-202612FJ-248001001)资格预审公告",
+   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261217/0517f92a-0724-4ec9-ab54-08b05cf6cfd3.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261217/0517f92a-0724-4ec9-ab54-08b05cf6cfd3.html",
+   "source": "hbbidcloud",
+   "region": "湖北",
+   "industry": "房建",
+   "noticeType": "资格预审公告",
+   "workType": "施工",
+   "tenderer": "—",
+   "publishTime": "2026-12-17",
+   "summary": "【资格预审公告】国家税务总局蕲春县税务局漕河税务分局综合业务办公用房维修改造项目(HBSJ-202612FJ-248001001)资格预审公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "755aa6b01bf55db2",
    "title": "湖北农发恒泰农业有限公司“江汉大米”5G智能工厂联农带农建设项目EPC工程总承包(HBSJ-202612FJ-252001001)招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261216/646ffb95-a2b6-4693-9671-89a42f2158c2.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261216/646ffb95-a2b6-4693-9671-89a42f2158c2.html",
@@ -23,12 +37,12 @@
    "industry": "房建",
    "noticeType": "招标公告",
    "workType": "EPC/总承包",
-   "tenderer": "湖北农发恒泰农业有限公司",
+   "tenderer": "—",
    "publishTime": "2026-12-16",
-   "summary": "招标单位：湖北农发恒泰农业有限公司；招标范围：本项目为设计、采购、施工工程总承包EPC模式，包括本项目的设计、采购、施工、竣工验收、备案、移交、配合完成结（决）算、工程保修等阶段全过程实施和管理，并对工程的质量、安全、工期和造…；建设规模：智能烘干中心1栋（(600吨/批烘干设施"
+   "summary": "【招标公告】湖北农发恒泰农业有限公司“江汉大米”5G智能工厂联农带农建设项目EPC工程总承包(HBSJ-202612FJ-252001001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "0444c175d41aeaf2",
+   "id": "0d94d140d4b6c715",
    "title": "华中科技大学同济医学院附属协和医院车谷院区门诊楼改造项目项目报建公告(项目编号HBSJ-202612FJ-255)",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261216/913ffeaa-1f61-4236-a09a-f8a8f87a2346.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261216/913ffeaa-1f61-4236-a09a-f8a8f87a2346.html",
@@ -42,7 +56,7 @@
    "summary": "【项目报建公告】华中科技大学同济医学院附属协和医院车谷院区门诊楼改造项目项目报建公告(项目编号HBSJ-202612FJ-255) · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "9e06fb5d03e8886d",
+   "id": "d6d7d37af08fa7bd",
    "title": "【HSBFC14-20261001】国家文化产业研究中心文化数字化实验室改造项目采购公告",
    "url": "https://zb.ccnu.edu.cn/viewer.do?id=4074846&ver=2",
    "normalizedUrl": "https://zb.ccnu.edu.cn/viewer.do?id=4074846&ver=2",
@@ -54,20 +68,6 @@
    "tenderer": "华中师范大学",
    "publishTime": "2026-12-15",
    "summary": "【招标公告】（新）【快速采购】【HSBFC14-20261001】国家文化产业研究中心文化数字化实验室改造项目采购公告 · 地区：湖北武汉 · 来源：ccnu-zb · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "e047c6ae5ec0acf4",
-   "title": "2026年武汉市武昌区住宅老旧电梯更新项目(正式批） 工程总承包epc （评定分离）",
-   "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612141510117497&registrationId=202612141040476154&type=details",
-   "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612141510117497&registrationId=202612141040476154&type=details",
-   "source": "whzbtb",
-   "region": "湖北武汉",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "EPC/总承包",
-   "tenderer": "武汉弘德工程项目管理有限公司",
-   "publishTime": "2026-12-14",
-   "summary": "招标单位：武汉弘德工程项目管理有限公司；投标截止：2026-12-19 19:00"
   }
  ]
 }
