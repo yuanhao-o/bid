@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19 16:03",
+ "generatedAt": "2026-12-19 21:12",
  "since": "2026-12-17",
  "keywords": [
   "装饰",
@@ -14,7 +14,7 @@
  "count": 11,
  "items": [
   {
-   "id": "132a807015be9128",
+   "id": "fd2c6725fd451b1e",
    "title": "融通地产（河南）有限责任公司融棠·长治潞州店（和济医院改扩建）项目一期电梯设备采购公开招标公告",
    "url": "https://www.ronghw.cn/web-portal/index.html#/trade-info-detail?id=1583561069694291969&publishStatus=1&noticeType=1",
    "normalizedUrl": "https://www.ronghw.cn/web-portal/index.html#/trade-info-detail?id=1583561069694291969&publishStatus=1&noticeType=1",
@@ -26,6 +26,34 @@
    "tenderer": "融通地产（河南）有限责任公司",
    "publishTime": "2026-12-18 22:00",
    "summary": "【招标公告】融通地产（河南）有限责任公司融棠·长治潞州店（和济医院改扩建）项目一期电梯设备采购公开招标公告 · 地区：全国 · 来源：ronghw ·"
+  },
+  {
+   "id": "999ff51bc9a16c15",
+   "title": "【十堰市中心】张湾区汉江路片区城市更新项目EPC(HBSY-202612FJ-040001001)招标公告",
+   "url": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261218/d1493ab0-e067-4d33-af3f-d76a7aaffe25.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261218/d1493ab0-e067-4d33-af3f-d76a7aaffe25.html",
+   "source": "shiyan-ggzy",
+   "region": "湖北十堰",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "EPC/总承包",
+   "tenderer": "十堰福栖森林公园开发有限公司",
+   "publishTime": "2026-12-18",
+   "summary": "招标单位：十堰福栖森林公园开发有限公司；招标范围：本项目采用工程总承包（EPC）模式建设，工程总承包范围为工程总承包管理、工程设计、采购、施工、验收及缺陷期修复等工作，并对工程项目的质量、安全、工期、造价等全面管控；建设规模：项目拟对张湾区3个片区的老旧小区进行改造，主要完成公共"
+  },
+  {
+   "id": "308aa5d94387a8bb",
+   "title": "【黄冈市中心】福江路片区基础设施建设项目工程总承包（EPC）(HBHG-202612FJ-015001001)资审文件公告",
+   "url": "https://www.hbbidcloud.cn/huanggang/jyxx/004002/004002001/20261218/de2cbb22-1ed1-42a7-94f6-b72115de2fe7.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/huanggang/jyxx/004002/004002001/20261218/de2cbb22-1ed1-42a7-94f6-b72115de2fe7.html",
+   "source": "huanggang-ggzy",
+   "region": "湖北黄冈",
+   "industry": "房建",
+   "noticeType": "资格预审公告",
+   "workType": "EPC/总承包",
+   "tenderer": "黄冈高投盛景投资发展有限公司",
+   "publishTime": "2026-12-18",
+   "summary": "招标单位：黄冈高投盛景投资发展有限公司；招标范围：负责福江路片区基础设施建设项目工程总承包（EPC），主要建设内容包括工程项目的设计、采购、施工直至所有承包范围内工作内容竣工验收合格、取得项目竣工联合验收合格意见书及整体移交，以及…；建设规模：本项目总用地面积为282731m2（"
   },
   {
    "id": "f8b617f0a61407eb",
@@ -42,35 +70,7 @@
    "summary": "招标单位：湖北赞璋城市发展建设有限公司；投标截止：2026-12-23 13:00"
   },
   {
-   "id": "a3ba1e5079b9ec0f",
-   "title": "【十堰市中心】张湾区汉江路片区城市更新项目EPC(HBSY-202612FJ-040001001)招标公告",
-   "url": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261218/d1493ab0-e067-4d33-af3f-d76a7aaffe25.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261218/d1493ab0-e067-4d33-af3f-d76a7aaffe25.html",
-   "source": "shiyan-ggzy",
-   "region": "湖北十堰",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "EPC/总承包",
-   "tenderer": "十堰福栖森林公园开发有限公司",
-   "publishTime": "2026-12-18",
-   "summary": "招标单位：十堰福栖森林公园开发有限公司；招标范围：本项目采用工程总承包（EPC）模式建设，工程总承包范围为工程总承包管理、工程设计、采购、施工、验收及缺陷期修复等工作，并对工程项目的质量、安全、工期、造价等全面管控；建设规模：项目拟对张湾区3个片区的老旧小区进行改造，主要完成公共"
-  },
-  {
-   "id": "a64f02086deff6ef",
-   "title": "【黄冈市中心】福江路片区基础设施建设项目工程总承包（EPC）(HBHG-202612FJ-015001001)资审文件公告",
-   "url": "https://www.hbbidcloud.cn/huanggang/jyxx/004002/004002001/20261218/de2cbb22-1ed1-42a7-94f6-b72115de2fe7.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/huanggang/jyxx/004002/004002001/20261218/de2cbb22-1ed1-42a7-94f6-b72115de2fe7.html",
-   "source": "huanggang-ggzy",
-   "region": "湖北黄冈",
-   "industry": "房建",
-   "noticeType": "资格预审公告",
-   "workType": "EPC/总承包",
-   "tenderer": "黄冈高投盛景投资发展有限公司",
-   "publishTime": "2026-12-18",
-   "summary": "招标单位：黄冈高投盛景投资发展有限公司；招标范围：负责福江路片区基础设施建设项目工程总承包（EPC），主要建设内容包括工程项目的设计、采购、施工直至所有承包范围内工作内容竣工验收合格、取得项目竣工联合验收合格意见书及整体移交，以及…；建设规模：本项目总用地面积为282731m2（"
-  },
-  {
-   "id": "88ebc64985228413",
+   "id": "dac93a5b0cbe1fbb",
    "title": "中国农业银行武汉金融研修院局部维修改造项目项目报建公告(项目编号HBSJ-202612FJ-257)",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261217/d0f7dfa5-eb10-4335-aac9-06d9c8e76bb8.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261217/d0f7dfa5-eb10-4335-aac9-06d9c8e76bb8.html",
@@ -81,10 +81,10 @@
    "workType": "施工",
    "tenderer": "—",
    "publishTime": "2026-12-17",
-   "summary": "总投资额（万元） 735.1 612-420106-04-01-838904 2026/12/17 2026/12/21 027-86629315"
+   "summary": "【项目报建公告】中国农业银行武汉金融研修院局部维修改造项目项目报建公告(项目编号HBSJ-202612FJ-257) · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "e82edcfb1287a7fd",
+   "id": "36d6bb3b6fc2a2ef",
    "title": "国家税务总局蕲春县税务局漕河税务分局综合业务办公用房维修改造项目(HBSJ-202612FJ-248001001)资格预审公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261217/0517f92a-0724-4ec9-ab54-08b05cf6cfd3.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261217/0517f92a-0724-4ec9-ab54-08b05cf6cfd3.html",
@@ -96,6 +96,34 @@
    "tenderer": "—",
    "publishTime": "2026-12-17",
    "summary": "【资格预审公告】国家税务总局蕲春县税务局漕河税务分局综合业务办公用房维修改造项目(HBSJ-202612FJ-248001001)资格预审公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "9b90af76a0709273",
+   "title": "【十堰市中心】楚韵雅居保障房建设项目工程总承包(HBSY-202507FJ-020002001)资审文件公告",
+   "url": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261217/09c35d27-6c89-4de3-889e-a4f1b86e4467.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261217/09c35d27-6c89-4de3-889e-a4f1b86e4467.html",
+   "source": "shiyan-ggzy",
+   "region": "湖北十堰",
+   "industry": "房建",
+   "noticeType": "资格预审公告",
+   "workType": "EPC/总承包",
+   "tenderer": "—",
+   "publishTime": "2026-12-17",
+   "summary": "【资格预审公告】【十堰市中心】楚韵雅居保障房建设项目工程总承包(HBSY-202507FJ-020002001)资审文件公告 · 地区：湖北十堰 · 来源：shiyan-ggzy · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "fd20f4cae4301a6f",
+   "title": "【随州市本级中心】随州市白桃安置房建设项目10kV供电专线工程工程总承包（EPC）(HBSU-202411FJ-011005001)招标公告",
+   "url": "https://www.hbbidcloud.cn/suizhou/jyxx/004002/004002001/20261217/d03160d5-331d-43be-9a8a-21688a9445c0.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/suizhou/jyxx/004002/004002001/20261217/d03160d5-331d-43be-9a8a-21688a9445c0.html",
+   "source": "suizhou-ggzy",
+   "region": "湖北随州",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "EPC/总承包",
+   "tenderer": "随州市发展实业有限公司",
+   "publishTime": "2026-12-17",
+   "summary": "招标单位：随州市发展实业有限公司；招标范围：随州市白桃安置房建设项目10kV供电专线工程工程总承包（EPC），依据供电公司批复的随州市白桃安置房建设项目10kV供电专线工程的高压供电方案、及招标人提供的初步设计图，并按要求进…；建设规模：1）从110kV向阳变电站10kV备用间隔"
   },
   {
    "id": "547348773f18ec13",
@@ -124,34 +152,6 @@
    "tenderer": "武汉科技大学",
    "publishTime": "2026-12-17",
    "summary": "【谈判公告】武汉科技大学同声传译实验室升级改造项目（二次）竞争性谈判公告 · 地区：湖北武汉 · 来源：wust-cgpt · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "4be49f8721fd121e",
-   "title": "【十堰市中心】楚韵雅居保障房建设项目工程总承包(HBSY-202507FJ-020002001)资审文件公告",
-   "url": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261217/09c35d27-6c89-4de3-889e-a4f1b86e4467.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/shiyan/jyxx/004002/004002001/20261217/09c35d27-6c89-4de3-889e-a4f1b86e4467.html",
-   "source": "shiyan-ggzy",
-   "region": "湖北十堰",
-   "industry": "房建",
-   "noticeType": "资格预审公告",
-   "workType": "EPC/总承包",
-   "tenderer": "湖北楚韵置业有限公司",
-   "publishTime": "2026-12-17",
-   "summary": "招标单位：湖北楚韵置业有限公司；招标范围：本项目工程总承包范围内的设计、采购、施工及相关工程设施设备采购，验收、移交、缺陷责任保修及服务直至整体移交；建设规模：项目占地面积35404平方米，总建筑面积100975.32平方米，其中，地上82559.12平方米，地下18416.2平"
-  },
-  {
-   "id": "97e0b8f66889cb72",
-   "title": "【随州市本级中心】随州市白桃安置房建设项目10kV供电专线工程工程总承包（EPC）(HBSU-202411FJ-011005001)招标公告",
-   "url": "https://www.hbbidcloud.cn/suizhou/jyxx/004002/004002001/20261217/d03160d5-331d-43be-9a8a-21688a9445c0.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/suizhou/jyxx/004002/004002001/20261217/d03160d5-331d-43be-9a8a-21688a9445c0.html",
-   "source": "suizhou-ggzy",
-   "region": "湖北随州",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "EPC/总承包",
-   "tenderer": "随州市发展实业有限公司",
-   "publishTime": "2026-12-17",
-   "summary": "招标单位：随州市发展实业有限公司；招标范围：随州市白桃安置房建设项目10kV供电专线工程工程总承包（EPC），依据供电公司批复的随州市白桃安置房建设项目10kV供电专线工程的高压供电方案、及招标人提供的初步设计图，并按要求进…；建设规模：1）从110kV向阳变电站10kV备用间隔"
   },
   {
    "id": "0f2ad838b8ec5c84",
