@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24 22:49",
- "since": "2026-12-22",
+ "generatedAt": "2026-12-25 13:52",
+ "since": "2026-12-23",
  "keywords": [
   "装饰",
   "装修",
@@ -11,10 +11,10 @@
   "EPC",
   "总承包"
  ],
- "count": 14,
+ "count": 9,
  "items": [
   {
-   "id": "89f92c81fe32da20",
+   "id": "2017e41c97cf27a4",
    "title": "华中农业大学公共租赁住房项目（二期）工程总承包（EPC）(HBSJ-202412FJ-265003001)招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261224/844049ac-2924-4a22-a6c5-dbccd0eba099.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261224/844049ac-2924-4a22-a6c5-dbccd0eba099.html",
@@ -23,12 +23,12 @@
    "industry": "房建",
    "noticeType": "招标公告",
    "workType": "EPC/总承包",
-   "tenderer": "华中农业大学",
+   "tenderer": "—",
    "publishTime": "2026-12-24",
-   "summary": "招标单位：华中农业大学；招标范围：本项目采用工程总承包（EPC）方式发包，包括本项目的施工图设计、采购、施工直至所有承包范围竣工验收合格、取得项目竣工验收备案证及整体移交，招标人要求的其它工作等所有内容，以及红线范…；建设规模：总建筑面积：21227.29㎡，其中地上建筑面积：1"
+   "summary": "【招标公告】华中农业大学公共租赁住房项目（二期）工程总承包（EPC）(HBSJ-202412FJ-265003001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "33a57719e34578a2",
+   "id": "eea142710ee755a3",
    "title": "武汉科技大学黄家湖校区南区学生公寓（南1-南13舍）提质改造项目项目报建公告(项目编号HBSJ-202612FJ-260)",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261224/ca925b5e-63c3-4337-866a-745c5d482e72.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261224/ca925b5e-63c3-4337-866a-745c5d482e72.html",
@@ -42,7 +42,7 @@
    "summary": "【项目报建公告】武汉科技大学黄家湖校区南区学生公寓（南1-南13舍）提质改造项目项目报建公告(项目编号HBSJ-202612FJ-260) · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "a5e6fc786c51ddf5",
+   "id": "27a2de8f3c0c8c9d",
    "title": "【孝感市本级中心】孝感光电子信息产业园5#楼装修工程设计装修一体化项目报建公告(项目编号HBXG-202612FJ-034)",
    "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261224/ec1543e0-2c7f-44af-bc29-9e4f5b6a0c3c.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261224/ec1543e0-2c7f-44af-bc29-9e4f5b6a0c3c.html",
@@ -56,7 +56,7 @@
    "summary": "【项目报建公告】【孝感市本级中心】孝感光电子信息产业园5#楼装修工程设计装修一体化项目报建公告(项目编号HBXG-202612FJ-034) · 地区：湖北孝感 · 来源：xiaogan-ggzy · 正文要点待补，以原文为准"
   },
   {
-   "id": "9b987f663f5bcb08",
+   "id": "f9f9227754ad92f2",
    "title": "湖北河口全向信标测距仪台更新改造工程土建及外供电工程(HBSJ-202611FJ-226001001)招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261223/37c1f75c-4868-4458-ad38-6aa243c80c87.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261223/37c1f75c-4868-4458-ad38-6aa243c80c87.html",
@@ -70,7 +70,7 @@
    "summary": "【招标公告】湖北河口全向信标测距仪台更新改造工程土建及外供电工程(HBSJ-202611FJ-226001001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "fd88a584e05a837b",
+   "id": "970da34c6c4b4454",
    "title": "【孝感市本级中心】激光产业园三期20号楼装修项目报建公告(项目编号HBXG-202612FJ-033)",
    "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261223/7847dd72-c6e2-4121-8e0a-439511180984.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261223/7847dd72-c6e2-4121-8e0a-439511180984.html",
@@ -138,76 +138,6 @@
    "tenderer": "华中科技大学",
    "publishTime": "2026-12-23",
    "summary": "预算投资：39.996万元。一、 采购项目信息 1 ． 项目名称： 华中科技大学 校医院国产虚拟化备份与机房网络升级改造 项目 2．项目编号： HW20260711 、 GXCZ-C-26130638 3． 项目概况： 本项目拟…"
-  },
-  {
-   "id": "cac4c78f787fb83f",
-   "title": "北京君达赵家楼饭店有限责任公司北京盛芳胡同2号综合改造项目施工总承包公开招标公告",
-   "url": "https://www.ronghw.cn/web-portal/index.html#/trade-info-detail?id=1584624979959136257&publishStatus=1&noticeType=1",
-   "normalizedUrl": "https://www.ronghw.cn/web-portal/index.html#/trade-info-detail?id=1584624979959136257&publishStatus=1&noticeType=1",
-   "source": "ronghw",
-   "region": "全国",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "EPC/总承包",
-   "tenderer": "中国融通旅业发展集团有限公司",
-   "publishTime": "2026-12-22 22:00",
-   "summary": "【招标公告】北京君达赵家楼饭店有限责任公司北京盛芳胡同2号综合改造项目施工总承包公开招标公告 · 地区：全国 · 来源：ronghw ·"
-  },
-  {
-   "id": "32fb7605ad6bc4ef",
-   "title": "三峡大学科技学院转设项目（14#、15#学生宿舍及配套工程）工程总承包（EPC）(HBSJ-202205FJ-078006001)招标公告",
-   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261222/bf1f17a6-8464-4797-b494-dd137024558a.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261222/bf1f17a6-8464-4797-b494-dd137024558a.html",
-   "source": "hbbidcloud",
-   "region": "湖北",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "EPC/总承包",
-   "tenderer": "—",
-   "publishTime": "2026-12-22",
-   "summary": "【招标公告】三峡大学科技学院转设项目（14#、15#学生宿舍及配套工程）工程总承包（EPC）(HBSJ-202205FJ-078006001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "69086e5bf96a9f6e",
-   "title": "【仙桃市中心】仙桃高新区新型电池材料产业园项目（一期）(EPC)土方回填工程项目报建公告(项目编号HBXT-202612FJ-035)",
-   "url": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261222/829e0767-f72e-46bb-bffc-b224d086670c.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261222/829e0767-f72e-46bb-bffc-b224d086670c.html",
-   "source": "xiantao-ggzy",
-   "region": "湖北仙桃",
-   "industry": "房建",
-   "noticeType": "项目报建公告",
-   "workType": "EPC/总承包",
-   "tenderer": "—",
-   "publishTime": "2026-12-22",
-   "summary": "【项目报建公告】【仙桃市中心】仙桃高新区新型电池材料产业园项目（一期）(EPC)土方回填工程项目报建公告(项目编号HBXT-202612FJ-035) · 地区：湖北仙桃 · 来源：xiantao-ggzy · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "2ee6376ae80abb23",
-   "title": "前川水厂升级改造和滠水河取水配套完善工程—前川水厂双水源新建及改造加药系统工程",
-   "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612211530547803&registrationId=202612211435017345&type=details",
-   "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612211530547803&registrationId=202612211435017345&type=details",
-   "source": "whzbtb",
-   "region": "湖北武汉",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "施工",
-   "tenderer": "武汉黄陂上实水务有限公司",
-   "publishTime": "2026-12-22",
-   "summary": "招标单位：武汉黄陂上实水务有限公司；投标截止：2027-01-14 09:00 | 评标办法：（适用于评定；评标办法：（适用于评定分离）武汉市工程建设项目招标文件通用示范文本（综合评估法_一次性汇总"
-  },
-  {
-   "id": "9965eab8e633a63d",
-   "title": "新能源零部件项目一期工程总承包（EPC）",
-   "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612221025242175&registrationId=202612211328101092&type=details",
-   "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612221025242175&registrationId=202612211328101092&type=details",
-   "source": "whzbtb",
-   "region": "湖北武汉",
-   "industry": "房建",
-   "noticeType": "招标公告",
-   "workType": "EPC/总承包",
-   "tenderer": "武汉光谷科技园集团有限公司",
-   "publishTime": "2026-12-22",
-   "summary": "招标单位：武汉光谷科技园集团有限公司；投标截止：2026-12-28 12:00"
   }
  ]
 }
