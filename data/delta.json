@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25 13:52",
+ "generatedAt": "2026-12-25 16:57",
  "since": "2026-12-23",
  "keywords": [
   "装饰",
@@ -11,8 +11,92 @@
   "EPC",
   "总承包"
  ],
- "count": 9,
+ "count": 13,
  "items": [
+  {
+   "id": "27ca256ff661cc65",
+   "title": "宗关水厂升级改造工程工程总承包EPC-深度处理综合车间设备采购",
+   "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612221909400039&registrationId=202612211635202606&type=details",
+   "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612221909400039&registrationId=202612211635202606&type=details",
+   "source": "whzbtb",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "EPC/总承包",
+   "tenderer": "武汉汉水高新科技有限公司,江苏苏美达成套设备工程有限公司",
+   "publishTime": "2026-12-25",
+   "summary": "招标单位：武汉汉水高新科技有限公司,江苏苏美达成套设备工程有限公司；投标截止：2027-01-18 09:29 | 评标办法：（适用于评定；评标办法：（适用于评定分离）武汉市工程建设项目招标文件通用示范文本（综合评估法_一次性汇总"
+  },
+  {
+   "id": "6366d16be0457df8",
+   "title": "华中农业大学公共租赁住房项目（二期）工程总承包（EPC）招标公告",
+   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261224/844049ac-2924-4a22-a6c5-dbccd0eba099.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261224/844049ac-2924-4a22-a6c5-dbccd0eba099.html",
+   "source": "hzau-ztb",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "EPC/总承包",
+   "tenderer": "华中农业大学",
+   "publishTime": "2026-12-24",
+   "summary": "【招标公告】华中农业大学公共租赁住房项目（二期）工程总承包（EPC）招标公告 · 地区：湖北武汉 · 来源：hzau-ztb · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "ffa62cf80180b88b",
+   "title": "武汉科技大学黄家湖校区南区学生公寓（南1-南13舍）提质改造项目项目报建公告(项目编号HBSJ-202612FJ-260)",
+   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261224/ca925b5e-63c3-4337-866a-745c5d482e72.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261224/ca925b5e-63c3-4337-866a-745c5d482e72.html",
+   "source": "hbbidcloud",
+   "region": "湖北",
+   "industry": "房建",
+   "noticeType": "项目报建公告",
+   "workType": "施工",
+   "tenderer": "—",
+   "publishTime": "2026-12-24",
+   "summary": "【项目报建公告】武汉科技大学黄家湖校区南区学生公寓（南1-南13舍）提质改造项目项目报建公告(项目编号HBSJ-202612FJ-260) · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "dd3b382cb16fdabd",
+   "title": "【孝感市本级中心】孝感光电子信息产业园5#楼装修工程设计装修一体化项目报建公告(项目编号HBXG-202612FJ-034)",
+   "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261224/ec1543e0-2c7f-44af-bc29-9e4f5b6a0c3c.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261224/ec1543e0-2c7f-44af-bc29-9e4f5b6a0c3c.html",
+   "source": "xiaogan-ggzy",
+   "region": "湖北孝感",
+   "industry": "房建",
+   "noticeType": "项目报建公告",
+   "workType": "设计",
+   "tenderer": "—",
+   "publishTime": "2026-12-24",
+   "summary": "【项目报建公告】【孝感市本级中心】孝感光电子信息产业园5#楼装修工程设计装修一体化项目报建公告(项目编号HBXG-202612FJ-034) · 地区：湖北孝感 · 来源：xiaogan-ggzy · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "09d3c7212276ae2e",
+   "title": "武汉大学文理学部9区8栋3门301号人才房装修工程招标公告",
+   "url": "https://zb.whu.edu.cn/info/1034/152731.htm",
+   "normalizedUrl": "https://zb.whu.edu.cn/info/1034/152731.htm",
+   "source": "whu-zb",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "施工",
+   "tenderer": "武汉大学",
+   "publishTime": "2026-12-24",
+   "summary": "【招标公告】武汉大学文理学部9区8栋3门301号人才房装修工程招标公告 · 地区：湖北武汉 · 来源：whu-zb · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "5418018d642f1853",
+   "title": "【校园规划与基建处分散采购】中国地质大学（武汉） 劳服大楼屋面渗漏维修项目工程施工询比采购公告",
+   "url": "https://cggl.cug.edu.cn/fscggg/7418.chtml",
+   "normalizedUrl": "https://cggl.cug.edu.cn/fscggg/7418.chtml",
+   "source": "cug-cggl",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "施工",
+   "tenderer": "中国地质大学（武汉）",
+   "publishTime": "2026-12-24",
+   "summary": "【招标公告】【校园规划与基建处分散采购】中国地质大学（武汉） 劳服大楼屋面渗漏维修项目工程施工询比采购公告 · 地区：湖北武汉 · 来源：cug-cggl · 正文要点待补，以原文为准"
+  },
   {
    "id": "2017e41c97cf27a4",
    "title": "华中农业大学公共租赁住房项目（二期）工程总承包（EPC）(HBSJ-202412FJ-265003001)招标公告",
@@ -28,35 +112,7 @@
    "summary": "【招标公告】华中农业大学公共租赁住房项目（二期）工程总承包（EPC）(HBSJ-202412FJ-265003001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "eea142710ee755a3",
-   "title": "武汉科技大学黄家湖校区南区学生公寓（南1-南13舍）提质改造项目项目报建公告(项目编号HBSJ-202612FJ-260)",
-   "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261224/ca925b5e-63c3-4337-866a-745c5d482e72.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004001/004001001/20261224/ca925b5e-63c3-4337-866a-745c5d482e72.html",
-   "source": "hbbidcloud",
-   "region": "湖北",
-   "industry": "房建",
-   "noticeType": "项目报建公告",
-   "workType": "施工",
-   "tenderer": "—",
-   "publishTime": "2026-12-24",
-   "summary": "【项目报建公告】武汉科技大学黄家湖校区南区学生公寓（南1-南13舍）提质改造项目项目报建公告(项目编号HBSJ-202612FJ-260) · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "27a2de8f3c0c8c9d",
-   "title": "【孝感市本级中心】孝感光电子信息产业园5#楼装修工程设计装修一体化项目报建公告(项目编号HBXG-202612FJ-034)",
-   "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261224/ec1543e0-2c7f-44af-bc29-9e4f5b6a0c3c.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261224/ec1543e0-2c7f-44af-bc29-9e4f5b6a0c3c.html",
-   "source": "xiaogan-ggzy",
-   "region": "湖北孝感",
-   "industry": "房建",
-   "noticeType": "项目报建公告",
-   "workType": "设计",
-   "tenderer": "—",
-   "publishTime": "2026-12-24",
-   "summary": "【项目报建公告】【孝感市本级中心】孝感光电子信息产业园5#楼装修工程设计装修一体化项目报建公告(项目编号HBXG-202612FJ-034) · 地区：湖北孝感 · 来源：xiaogan-ggzy · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "f9f9227754ad92f2",
+   "id": "4bef077469519d87",
    "title": "湖北河口全向信标测距仪台更新改造工程土建及外供电工程(HBSJ-202611FJ-226001001)招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261223/37c1f75c-4868-4458-ad38-6aa243c80c87.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261223/37c1f75c-4868-4458-ad38-6aa243c80c87.html",
@@ -70,21 +126,7 @@
    "summary": "【招标公告】湖北河口全向信标测距仪台更新改造工程土建及外供电工程(HBSJ-202611FJ-226001001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "970da34c6c4b4454",
-   "title": "【孝感市本级中心】激光产业园三期20号楼装修项目报建公告(项目编号HBXG-202612FJ-033)",
-   "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261223/7847dd72-c6e2-4121-8e0a-439511180984.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261223/7847dd72-c6e2-4121-8e0a-439511180984.html",
-   "source": "xiaogan-ggzy",
-   "region": "湖北孝感",
-   "industry": "房建",
-   "noticeType": "项目报建公告",
-   "workType": "施工",
-   "tenderer": "—",
-   "publishTime": "2026-12-23",
-   "summary": "【项目报建公告】【孝感市本级中心】激光产业园三期20号楼装修项目报建公告(项目编号HBXG-202612FJ-033) · 地区：湖北孝感 · 来源：xiaogan-ggzy · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "dd6f4837c43bad54",
+   "id": "7a4ca98ced6823d3",
    "title": "黄陂区2026年老旧小区改造工程",
    "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612231537464343&registrationId=202612161514033037&type=details",
    "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612231537464343&registrationId=202612161514033037&type=details",
@@ -98,7 +140,7 @@
    "summary": "招标单位：武汉市黄陂区住房和城市更新局；投标截止：2027-01-14 09:59 | 评标办法：（适用于评定；评标办法：（适用于评定分离）武汉市房屋建筑和市政工程施工招标文件示范文本"
   },
   {
-   "id": "fea08706e34e3c9e",
+   "id": "8ab9592cdbe81371",
    "title": "云上城B4/6/8/9栋改造提升项目工程总承包（评定分离）",
    "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612231513296512&registrationId=202612161609482323&type=details",
    "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612231513296512&registrationId=202612161609482323&type=details",
@@ -112,7 +154,21 @@
    "summary": "招标单位：武汉安居置业有限公司；投标截止：2026-12-28 19:00"
   },
   {
-   "id": "09b83abf5d8cfb61",
+   "id": "ead69f4b388c5860",
+   "title": "【孝感市本级中心】激光产业园三期20号楼装修项目报建公告(项目编号HBXG-202612FJ-033)",
+   "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261223/7847dd72-c6e2-4121-8e0a-439511180984.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261223/7847dd72-c6e2-4121-8e0a-439511180984.html",
+   "source": "xiaogan-ggzy",
+   "region": "湖北孝感",
+   "industry": "房建",
+   "noticeType": "项目报建公告",
+   "workType": "施工",
+   "tenderer": "—",
+   "publishTime": "2026-12-23",
+   "summary": "【项目报建公告】【孝感市本级中心】激光产业园三期20号楼装修项目报建公告(项目编号HBXG-202612FJ-033) · 地区：湖北孝感 · 来源：xiaogan-ggzy · 正文要点待补，以原文为准"
+  },
+  {
+   "id": "b59f5486385e9e3a",
    "title": "[HW20260709]华中科技大学东四学生食堂“一站式”学生社区中部片区学生活动中心文化装饰项目（二次）询比公告",
    "url": "http://cgzx.hust.edu.cn/cgjzcg/52799.chtml",
    "normalizedUrl": "http://cgzx.hust.edu.cn/cgjzcg/52799.chtml",
@@ -126,7 +182,7 @@
    "summary": "投标截止：2026年 12 月 30 日 上午10 : 0 0 时（北京时间）。一、采购项目信息 1.项目名称：华中科技大学东四学生食堂“一站式”学生社区中部片区学生活动中心文化装饰项目（二次） 2.项目编号：招案2026-5714（校内编号HW20260709） 3.项目概况："
   },
   {
-   "id": "4d633b888759084c",
+   "id": "ebe6249785447a00",
    "title": "[HW20260711]华中科技大学校医院国产虚拟化备份与机房网络升级改造项目询比公告",
    "url": "http://cgzx.hust.edu.cn/cgjzcg/52797.chtml",
    "normalizedUrl": "http://cgzx.hust.edu.cn/cgjzcg/52797.chtml",
