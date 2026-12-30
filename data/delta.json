@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30 14:09",
+ "generatedAt": "2026-12-30 15:40",
  "since": "2026-12-28",
  "keywords": [
   "装饰",
@@ -11,10 +11,38 @@
   "EPC",
   "总承包"
  ],
- "count": 17,
+ "count": 19,
  "items": [
   {
-   "id": "68a0f4d2e3e16279",
+   "id": "b1b0505baa409c35",
+   "title": "武商MALL A1座消防更新工程设计施工一体化项目",
+   "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612301033338487&registrationId=202612281138058793&type=details",
+   "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612301033338487&registrationId=202612281138058793&type=details",
+   "source": "whzbtb",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "EPC/总承包",
+   "tenderer": "武商集团股份有限公司武汉国际广场购物中心",
+   "publishTime": "2026-12-30",
+   "summary": "招标单位：武商集团股份有限公司武汉国际广场购物中心；投标截止：2027-01-21 09:59 | 评标办法：（适用于评定；评标办法：（适用于评定分离）武汉市建设工程工程总承包招标文件示范文本（综合评估法）"
+  },
+  {
+   "id": "7d6a0c42066edb2c",
+   "title": "前川水厂升级改造和滠水河取水配套完善工程—前川水厂双水源新建及改造加药系统工程（设备采购及安装）",
+   "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612301011082571&registrationId=202612291355103969&type=details",
+   "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612301011082571&registrationId=202612291355103969&type=details",
+   "source": "whzbtb",
+   "region": "湖北武汉",
+   "industry": "房建",
+   "noticeType": "招标公告",
+   "workType": "施工",
+   "tenderer": "武汉黄陂上实水务有限公司",
+   "publishTime": "2026-12-30",
+   "summary": "招标单位：武汉黄陂上实水务有限公司；投标截止：2027-01-22 09:00 | 评标办法：（适用于评定；评标办法：（适用于评定分离）武汉市工程建设项目招标文件通用示范文本（综合评估法_一次性汇总"
+  },
+  {
+   "id": "0b84ebffc30b20ba",
    "title": "【仙桃市中心】仙桃市长埫口镇富硒大豆冷链物流建设项目（一期）（EPC）项目报建公告(项目编号HBXT-202612FJ-036)",
    "url": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261230/3c61ac86-fb88-4b4d-81f6-b9cd54036bec.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261230/3c61ac86-fb88-4b4d-81f6-b9cd54036bec.html",
@@ -28,7 +56,7 @@
    "summary": "配套建设道路、停车位、充电桩、给排水、电力通信等设施 总投资额（万元） 11450.99 仙发改审批[2026]115号 2026/12/30 2026/12/31"
   },
   {
-   "id": "67877cbcac309199",
+   "id": "c75a980e36af4a80",
    "title": "湖北中烟工业有限责任公司红安卷烟厂车间改造项目购置工艺冷却水设备(HBSJ-202608FJ-169002001)公开招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261229/7a6742ad-fc36-4642-a6ef-d51ef06556a0.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261229/7a6742ad-fc36-4642-a6ef-d51ef06556a0.html",
@@ -42,7 +70,7 @@
    "summary": "【招标公告】湖北中烟工业有限责任公司红安卷烟厂车间改造项目购置工艺冷却水设备(HBSJ-202608FJ-169002001)公开招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "47270160487d97a6",
+   "id": "27707cf2c2eaa54c",
    "title": "东湖新技术开发区光谷四路P(2026)132号地块工程总承包（EPC）全过程监理(HBSJ-202612FJ-256001001)招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261229/4b0ff64d-efe7-4133-b13e-ee69b88cfd7a.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261229/4b0ff64d-efe7-4133-b13e-ee69b88cfd7a.html",
@@ -56,63 +84,7 @@
    "summary": "【招标公告】东湖新技术开发区光谷四路P(2026)132号地块工程总承包（EPC）全过程监理(HBSJ-202612FJ-256001001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "42a3232725a0f481",
-   "title": "【孝感市本级中心】孝感高新区智能传感器产业园（三期）项目（EPC）项目报建公告(项目编号HBXG-202612FJ-035)",
-   "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261229/26e8de81-9561-4094-b520-cdb320a11db0.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261229/26e8de81-9561-4094-b520-cdb320a11db0.html",
-   "source": "xiaogan-ggzy",
-   "region": "湖北孝感",
-   "industry": "房建",
-   "noticeType": "项目报建公告",
-   "workType": "EPC/总承包",
-   "tenderer": "—",
-   "publishTime": "2026-12-29",
-   "summary": "总投资额（万元） 28255.62 孝开发改审批【2026】47号 2026/12/29 2026/12/29"
-  },
-  {
-   "id": "260c6e1e10143f8a",
-   "title": "【孝感市本级中心】激光产业园三期20号楼装修激光产业园三期20号楼装修(HBXG-202612FJ-033001001)资审文件公告",
-   "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004002/004002001/20261229/528c3c4d-cc6e-440f-902a-d96f1de77591.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004002/004002001/20261229/528c3c4d-cc6e-440f-902a-d96f1de77591.html",
-   "source": "xiaogan-ggzy",
-   "region": "湖北孝感",
-   "industry": "房建",
-   "noticeType": "资格预审公告",
-   "workType": "施工",
-   "tenderer": "孝感市万屹资产运营有限公司",
-   "publishTime": "2026-12-29",
-   "summary": "招标单位：孝感市万屹资产运营有限公司；招标范围：对激光产业园20号楼进行洁净厂房装修，包括地面工程、墙面工程、天花工程、电气照明、给排水、消防、暖通等，具体详见本项目工程量清单及图纸全部内容；建设规模：对激光产业园20号楼进行洁净厂房装修，包括地面工程、墙面工程、天花工程、电气照"
-  },
-  {
-   "id": "850a15494ca3b5a7",
-   "title": "【潜江市中心】龍发·云麓書苑建设项目展示区精装修工程龍发·云麓書苑建设项目展示区精装修工程(HBQJ-202612FJ-040001001)资审文件公告",
-   "url": "https://www.hbbidcloud.cn/qianjiang/jyxx/004002/004002001/20261229/d15d8882-b558-40ed-a744-08cfab83e78e.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/qianjiang/jyxx/004002/004002001/20261229/d15d8882-b558-40ed-a744-08cfab83e78e.html",
-   "source": "qianjiang-ggzy",
-   "region": "湖北潜江",
-   "industry": "房建",
-   "noticeType": "资格预审公告",
-   "workType": "施工",
-   "tenderer": "中冶天工集团有限公司",
-   "publishTime": "2026-12-29",
-   "summary": "招标单位：中冶天工集团有限公司；招标范围：图纸和工程量清单所包含的全部内容 标段划分：本项目不分标段 计划工期：210日历天，计划开工日期2027年02月01日 合同估算价：743.8862万元 2.3其他：/ 3.申请人…。资格预审申请文件的递交 6.1 资格预审申请文件递交截"
-  },
-  {
-   "id": "ddec1b4769bf4eee",
-   "title": "【仙桃市中心】仙桃市长埫口镇富硒大豆冷链物流建设项目（一期）（EPC）项目报建公告(项目编号HBXT-202612FJ-036)",
-   "url": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261229/3c61ac86-fb88-4b4d-81f6-b9cd54036bec.html",
-   "normalizedUrl": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261229/3c61ac86-fb88-4b4d-81f6-b9cd54036bec.html",
-   "source": "xiantao-ggzy",
-   "region": "湖北仙桃",
-   "industry": "房建",
-   "noticeType": "项目报建公告",
-   "workType": "EPC/总承包",
-   "tenderer": "—",
-   "publishTime": "2026-12-29",
-   "summary": "【项目报建公告】【仙桃市中心】仙桃市长埫口镇富硒大豆冷链物流建设项目（一期）（EPC）项目报建公告(项目编号HBXT-202612FJ-036) · 地区：湖北仙桃 · 来源：xiantao-ggzy · 正文要点待补，以原文为准"
-  },
-  {
-   "id": "b735f4a356108f78",
+   "id": "016c5a04b281c85e",
    "title": "江夏经开科教示范园体育馆装饰装修工程-评定分离",
    "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612291649196416&registrationId=202612291513576930&type=details",
    "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612291649196416&registrationId=202612291513576930&type=details",
@@ -126,7 +98,7 @@
    "summary": "招标单位：武汉江夏园区产业投资有限公司；投标截止：2027-01-20 09:29 | 评标办法：（适用于评定；评标办法：（适用于评定分离）武汉市工程建设项目招标文件通用示范文本（综合评估法_一次性汇总"
   },
   {
-   "id": "9b813958e1458802",
+   "id": "0f575cdb11c8f418",
    "title": "九峯首府公用供电工程总承包（EPC）",
    "url": "https://www.whzbtbxt.cn/whebd/#/cmsIndex?path=tendererNotice&id=202612291124433003&registrationId=202612281614528255&type=details",
    "normalizedUrl": "https://www.whzbtbxt.cn/whebd#/cmsIndex?path=tendererNotice&id=202612291124433003&registrationId=202612281614528255&type=details",
@@ -140,7 +112,63 @@
    "summary": "招标单位：武汉光谷水资绿能投资有限公司；投标截止：2027-01-20 09:59 | 评标办法：（适用于评定；评标办法：（适用于评定分离）武汉市建设工程工程总承包招标文件示范文本（综合评估法）"
   },
   {
-   "id": "274af5dcb3e75c65",
+   "id": "4a0b5d7746f7da7a",
+   "title": "【孝感市本级中心】孝感高新区智能传感器产业园（三期）项目（EPC）项目报建公告(项目编号HBXG-202612FJ-035)",
+   "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261229/26e8de81-9561-4094-b520-cdb320a11db0.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004001/004001001/20261229/26e8de81-9561-4094-b520-cdb320a11db0.html",
+   "source": "xiaogan-ggzy",
+   "region": "湖北孝感",
+   "industry": "房建",
+   "noticeType": "项目报建公告",
+   "workType": "EPC/总承包",
+   "tenderer": "—",
+   "publishTime": "2026-12-29",
+   "summary": "总投资额（万元） 28255.62 孝开发改审批【2026】47号 2026/12/29 2026/12/29"
+  },
+  {
+   "id": "cb26ac624db4a1f1",
+   "title": "【孝感市本级中心】激光产业园三期20号楼装修激光产业园三期20号楼装修(HBXG-202612FJ-033001001)资审文件公告",
+   "url": "https://www.hbbidcloud.cn/xiaogan/jyxx/004002/004002001/20261229/528c3c4d-cc6e-440f-902a-d96f1de77591.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/xiaogan/jyxx/004002/004002001/20261229/528c3c4d-cc6e-440f-902a-d96f1de77591.html",
+   "source": "xiaogan-ggzy",
+   "region": "湖北孝感",
+   "industry": "房建",
+   "noticeType": "资格预审公告",
+   "workType": "施工",
+   "tenderer": "孝感市万屹资产运营有限公司",
+   "publishTime": "2026-12-29",
+   "summary": "招标单位：孝感市万屹资产运营有限公司；招标范围：对激光产业园20号楼进行洁净厂房装修，包括地面工程、墙面工程、天花工程、电气照明、给排水、消防、暖通等，具体详见本项目工程量清单及图纸全部内容；建设规模：对激光产业园20号楼进行洁净厂房装修，包括地面工程、墙面工程、天花工程、电气照"
+  },
+  {
+   "id": "daf2070b1badd790",
+   "title": "【仙桃市中心】仙桃市长埫口镇富硒大豆冷链物流建设项目（一期）（EPC）项目报建公告(项目编号HBXT-202612FJ-036)",
+   "url": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261229/3c61ac86-fb88-4b4d-81f6-b9cd54036bec.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/xiantao/jyxx/004001/004001001/20261229/3c61ac86-fb88-4b4d-81f6-b9cd54036bec.html",
+   "source": "xiantao-ggzy",
+   "region": "湖北仙桃",
+   "industry": "房建",
+   "noticeType": "项目报建公告",
+   "workType": "EPC/总承包",
+   "tenderer": "—",
+   "publishTime": "2026-12-29",
+   "summary": "配套建设道路、停车位、充电桩、给排水、电力通信等设施 总投资额（万元） 114.8522 仙发改审批[2026]115号 2026/12/29 2026/12/31"
+  },
+  {
+   "id": "e848cbc96330a2bf",
+   "title": "【潜江市中心】龍发·云麓書苑建设项目展示区精装修工程龍发·云麓書苑建设项目展示区精装修工程(HBQJ-202612FJ-040001001)资审文件公告",
+   "url": "https://www.hbbidcloud.cn/qianjiang/jyxx/004002/004002001/20261229/d15d8882-b558-40ed-a744-08cfab83e78e.html",
+   "normalizedUrl": "https://www.hbbidcloud.cn/qianjiang/jyxx/004002/004002001/20261229/d15d8882-b558-40ed-a744-08cfab83e78e.html",
+   "source": "qianjiang-ggzy",
+   "region": "湖北潜江",
+   "industry": "房建",
+   "noticeType": "资格预审公告",
+   "workType": "施工",
+   "tenderer": "中冶天工集团有限公司",
+   "publishTime": "2026-12-29",
+   "summary": "招标单位：中冶天工集团有限公司；招标范围：图纸和工程量清单所包含的全部内容 标段划分：本项目不分标段 计划工期：210日历天，计划开工日期2027年02月01日 合同估算价：743.8862万元 2.3其他：/ 3.申请人…。资格预审申请文件的递交 6.1 资格预审申请文件递交截"
+  },
+  {
+   "id": "0fe2a02ff102d1d6",
    "title": "中国融通财产保险有限公司车险理赔系统信创改造项目(二次)公开招标公告",
    "url": "https://www.ronghw.cn/web-portal/index.html#/trade-info-detail?id=1586046936342614016&publishStatus=1&noticeType=1",
    "normalizedUrl": "https://www.ronghw.cn/web-portal/index.html#/trade-info-detail?id=1586046936342614016&publishStatus=1&noticeType=1",
@@ -154,7 +182,7 @@
    "summary": "【招标公告】中国融通财产保险有限公司车险理赔系统信创改造项目(二次)公开招标公告 · 地区：全国 · 来源：ronghw ·"
   },
   {
-   "id": "75da2c54b4e63c64",
+   "id": "7d8200f8442173bb",
    "title": "融通传媒有限公司国防工业出版社紫竹院南路家属区老旧改造项目工程总承包（EPC）采购公开招标公告",
    "url": "https://www.ronghw.cn/web-portal/index.html#/trade-info-detail?id=1587063760781856769&publishStatus=1&noticeType=1",
    "normalizedUrl": "https://www.ronghw.cn/web-portal/index.html#/trade-info-detail?id=1587063760781856769&publishStatus=1&noticeType=1",
@@ -168,7 +196,7 @@
    "summary": "【招标公告】融通传媒有限公司国防工业出版社紫竹院南路家属区老旧改造项目工程总承包（EPC）采购公开招标公告 · 地区：全国 · 来源：ronghw ·"
   },
   {
-   "id": "f15e35767389e084",
+   "id": "6d2cb01f01aa2e85",
    "title": "中国融通财产保险有限公司投资估值报表系统信创改造项目公开招标公告",
    "url": "https://www.ronghw.cn/web-portal/index.html#/trade-info-detail?id=1586079416500113408&publishStatus=1&noticeType=1",
    "normalizedUrl": "https://www.ronghw.cn/web-portal/index.html#/trade-info-detail?id=1586079416500113408&publishStatus=1&noticeType=1",
@@ -182,7 +210,7 @@
    "summary": "【招标公告】中国融通财产保险有限公司投资估值报表系统信创改造项目公开招标公告 · 地区：全国 · 来源：ronghw ·"
   },
   {
-   "id": "4be1fc415ca59e05",
+   "id": "59797f14848d3ee3",
    "title": "湖北中烟工业有限责任公司红安卷烟厂车间改造项目购置空调机组(HBSJ-202608FJ-169005001)招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261228/0f9721db-260f-4b11-9c18-4d0373145ea5.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261228/0f9721db-260f-4b11-9c18-4d0373145ea5.html",
@@ -196,7 +224,7 @@
    "summary": "【招标公告】湖北中烟工业有限责任公司红安卷烟厂车间改造项目购置空调机组(HBSJ-202608FJ-169005001)招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "edeae53ee10b34ad",
+   "id": "3f1a9fde16d8abee",
    "title": "湖北中烟工业有限责任公司红安卷烟厂车间改造项目购置除尘机组及配套设备(HBSJ-202608FJ-169003001)公开招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261228/6161448f-ba5a-434c-8fc2-c6557d37ac71.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261228/6161448f-ba5a-434c-8fc2-c6557d37ac71.html",
@@ -210,7 +238,7 @@
    "summary": "【招标公告】湖北中烟工业有限责任公司红安卷烟厂车间改造项目购置除尘机组及配套设备(HBSJ-202608FJ-169003001)公开招标公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "4efbf76d37e2223c",
+   "id": "7a3636d2cc7679f1",
    "title": "中国农业银行武汉金融研修院局部维修改造项目施工总承包(HBSJ-202612FJ-257001001)资审文件公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261228/10dda632-d7e1-42b8-ba90-ebfb9dc25609.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261228/10dda632-d7e1-42b8-ba90-ebfb9dc25609.html",
@@ -224,7 +252,7 @@
    "summary": "【资格预审公告】中国农业银行武汉金融研修院局部维修改造项目施工总承包(HBSJ-202612FJ-257001001)资审文件公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "f6a99bdb2d691d54",
+   "id": "b1e546d27b3ee3c9",
    "title": "东湖新技术开发区光谷四路P(2026)132号地块工程总承包（EPC）(HBSJ-202612FJ-256002001)资审文件公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261228/88201e30-90ed-462b-9dbb-ebea926f9d9a.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261228/88201e30-90ed-462b-9dbb-ebea926f9d9a.html",
@@ -238,7 +266,7 @@
    "summary": "【资格预审公告】东湖新技术开发区光谷四路P(2026)132号地块工程总承包（EPC）(HBSJ-202612FJ-256002001)资审文件公告 · 地区：湖北 · 来源：hbbidcloud · 正文要点待补，以原文为准"
   },
   {
-   "id": "ab47c8c56ac2dffd",
+   "id": "472a9d38af2d2714",
    "title": "湖北中烟工业有限责任公司红安卷烟厂车间改造项目购置空压机及配套设备(HBSJ-202608FJ-169004001)招标公告",
    "url": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261228/c86f6d4b-5cde-4d13-b906-9fdf613bf25c.html",
    "normalizedUrl": "https://www.hbbidcloud.cn/shengbenji/jyxx/004002/004002001/20261228/c86f6d4b-5cde-4d13-b906-9fdf613bf25c.html",
